@@ -5,6 +5,6 @@ Install the following tools needed for amppd development:
 * Git
 * Springboot (STS 4 plugin for Eclipse, or independent STS) 
 * Maven (this comes with Eclipse 4.10)
-* Tomcat (Springboot has built-in Tomcat included in fat war, but might be useful to deploy apmpd to a Tomcat server directly)
-* Posttgres / MongoDB
+* Tomcat (Springboot has built-in Tomcat included in fat war, but might be useful to deploy amppd to a Tomcat server directly)
+* Postgres / MongoDB
 
