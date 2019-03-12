@@ -6,7 +6,8 @@ Install the following tools needed for amppd development:
         Eclipse (4.10): free
         Intellij: need license
     Git: one of the following
-        Git CLI
+        Git CLI: https://git-scm.com/downloads
+        Smartgit: https://www.syntevo.com/smartgit/
         Eclipse plugin: EGit
         Intellig has built-in Git support
 
