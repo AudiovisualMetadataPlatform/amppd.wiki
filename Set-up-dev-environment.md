@@ -9,7 +9,7 @@ Install the following tools needed for amppd development:
         Git CLI: https://git-scm.com/downloads
         Smartgit: https://www.syntevo.com/smartgit/
         Eclipse plugin: EGit
-        Intellig has built-in Git support
+        Intellij has built-in Git support
 
     Springboot: one of the following
         Standalone STS 4: https://spring.io/tools
