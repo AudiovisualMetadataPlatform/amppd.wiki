@@ -1,7 +1,7 @@
 Install the following tools needed for amppd development:
 
-    Java SE11
-        https://www.oracle.com/technetwork/java/javase/downloads/index.html
+    Java SE11 
+        We'll use OpenJDK instead of Oracle JDK: https://jdk.java.net/11/
     IDE that has built-in or plugin support for Git, Springboot, Maven etc, For ex.
         Eclipse (4.10): free
         Intellij: need license
